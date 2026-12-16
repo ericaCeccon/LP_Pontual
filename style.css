@@ -6046,6 +6046,13 @@ a {
     grid-column: span 3;
 }
 
+/* Quando o grid possui 6 recursos: 2 linhas equilibradas de 3 itens (2 + 2 + 2 = 6 colunas) */
+.features-frosted-grid--six .feature-frosted-item:nth-child(4),
+.features-frosted-grid--six .feature-frosted-item:nth-child(5),
+.features-frosted-grid--six .feature-frosted-item:nth-child(6) {
+    grid-column: span 2;
+}
+
 .feature-frosted-item::before {
     content: "";
     position: absolute;
@@ -6243,6 +6250,12 @@ a {
         grid-column: span 2;
     }
 
+    .features-frosted-grid--six .feature-frosted-item:nth-child(4),
+    .features-frosted-grid--six .feature-frosted-item:nth-child(5),
+    .features-frosted-grid--six .feature-frosted-item:nth-child(6) {
+        grid-column: span 1;
+    }
+
     .translucent-card {
         padding: 34px 28px 36px;
     }
@@ -6257,7 +6270,10 @@ a {
     .feature-frosted-item,
     .feature-frosted-item:nth-child(4),
     .feature-frosted-item:nth-child(5),
-    .feature-frosted-item.item-full-width {
+    .feature-frosted-item.item-full-width,
+    .features-frosted-grid--six .feature-frosted-item:nth-child(4),
+    .features-frosted-grid--six .feature-frosted-item:nth-child(5),
+    .features-frosted-grid--six .feature-frosted-item:nth-child(6) {
         grid-column: span 1;
         min-height: auto;
     }
